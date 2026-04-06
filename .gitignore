@@ -1,0 +1,16 @@
+# Rust
+server/target/
+
+# C++ build
+plugin/build/
+
+# Zydis copy (not used in final)
+plugin/src/zydis/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
